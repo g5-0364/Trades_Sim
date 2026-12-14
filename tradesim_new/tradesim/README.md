@@ -1,4 +1,4 @@
-# TradeSim - Stock Order-Matching Engine (Eval 1 prototype)
+# TradeSim - Stock Order-Matching Engine 
 
 A console stock exchange. Traders place BUY/SELL limit orders, a matching engine pairs them
 by price-time priority, and traders, holdings, orders and trades are stored in MySQL via JDBC.
