@@ -39,7 +39,3 @@ by price-time priority, and traders, holdings, orders and trades are stored in M
 8. Place order: trader 1, BUY, INFY, 1000 @ 1500 -> Insufficient funds error
 9. Place order: trader 2, SELL, INFY, 50 @ 1500 -> Insufficient holdings error
 10. In Workbench: SELECT * FROM trades; SELECT * FROM orders;
-
-## Planned for Eval 2
-Bot traders as threads, producer-consumer order queue, race-condition demo and fix,
-JDBC transactions (commit/rollback), generic Repository<T, ID>, Stream reports, CSV import/export, market orders.
