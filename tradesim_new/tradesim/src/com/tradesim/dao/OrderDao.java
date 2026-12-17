@@ -42,7 +42,7 @@ public class OrderDao {
         }
     }
 
-    // orders still waiting (loaded when the program starts)
+    // orders still waiting 
     public List<Order> getOpenOrders() throws SQLException {
         List<Order> list = new ArrayList<>();
         String sql = "SELECT * FROM orders WHERE status = 'OPEN' OR status = 'PARTIAL' ORDER BY id";
